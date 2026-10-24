@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CineFlow - Perfil</title>
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+  .movie-poster.p1 { background: linear-gradient(135deg, #0f172a 0%, #1e40af 50%, #06b6d4 100%); }
+  .movie-poster.p2 { background: linear-gradient(135deg, #450a0a 0%, #991b1b 50%, #f59e0b 100%); }
+  .movie-poster.p3 { background: linear-gradient(135deg, #052e16 0%, #166534 50%, #65a30d 100%); }
+  .movie-poster.p4 { background: linear-gradient(135deg, #1e1b4b 0%, #7c3aed 50%, #ec4899 100%); }
+  .movie-poster.p5 { background: linear-gradient(135deg, #0c0a09 0%, #44403c 50%, #f97316 100%); }
+  .movie-poster.p6 { background: linear-gradient(135deg, #4c1d95 0%, #be185d 50%, #f59e0b 100%); }
+  .favorites-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="logo">
+    <span class="logo-mark">C</span>
+    <span>Cine<span class="logo-accent">Flow</span></span>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">⌕</span>
+    <input type="text" placeholder="Buscar filmes, séries...">
+  </div>
+  <div class="topbar-actions">
+    <button class="icon-btn" title="Favoritos">♥</button>
+    <button class="icon-btn" title="Notificações">🔔</button>
+    <div class="user-avatar">A</div>
+  </div>
+</header>
+
+<div class="profile-wrapper">
+  <div class="profile-header">
+    <div class="profile-avatar">A</div>
+    <div class="profile-info" style="flex: 1;">
+      <h2>Andrey Mossoro</h2>
+      <p>ebiamossoro@gmail.com &nbsp;•&nbsp; Membro desde outubro de 2026</p>
+      <div class="profile-actions">
+        <button class="btn-outline">Editar perfil</button>
+        <button class="btn-outline">Alterar senha</button>
+        <button class="btn-outline danger">Sair da conta</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-value">24</div>
+      <div class="stat-label">Filmes favoritados</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">38</div>
+      <div class="stat-label">Avaliações feitas</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">8.1</div>
+      <div class="stat-label">Média das suas notas</div>
+    </div>
+  </div>
+
+  <h2 class="section-title" style="margin-bottom: 20px;">
+    Meus favoritos <a href="#">Ver tudo →</a>
+  </h2>
+  <div class="favorites-grid">
+    <div class="movie-card">
+      <div class="movie-poster p1">
+        <div class="movie-rating"><span class="star">★</span> 9</div>
+        <div class="movie-info">
+          <div class="movie-title">Horizonte Infinito</div>
+          <div class="movie-meta">2024 • Ficção</div>
+        </div>
+      </div>
+    </div>
+    <div class="movie-card">
+      <div class="movie-poster p4">
+        <div class="movie-rating"><span class="star">★</span> 9</div>
+        <div class="movie-info">
+          <div class="movie-title">Guerreiros do Alvorecer</div>
+          <div class="movie-meta">2024 • Ação</div>
+        </div>
+      </div>
+    </div>
+    <div class="movie-card">
+      <div class="movie-poster p2">
+        <div class="movie-rating"><span class="star">★</span> 8</div>
+        <div class="movie-info">
+          <div class="movie-title">Noite em Veneza</div>
+          <div class="movie-meta">2023 • Suspense</div>
+        </div>
+      </div>
+    </div>
+    <div class="movie-card">
+      <div class="movie-poster p3">
+        <div class="movie-rating"><span class="star">★</span> 8</div>
+        <div class="movie-info">
+          <div class="movie-title">O Último Verão</div>
+          <div class="movie-meta">2024 • Drama</div>
+        </div>
+      </div>
+    </div>
+    <div class="movie-card">
+      <div class="movie-poster p6">
+        <div class="movie-rating"><span class="star">★</span> 7</div>
+        <div class="movie-info">
+          <div class="movie-title">Cartas para o Mar</div>
+          <div class="movie-meta">2024 • Romance</div>
+        </div>
+      </div>
+    </div>
+    <div class="movie-card">
+      <div class="movie-poster p5">
+        <div class="movie-rating"><span class="star">★</span> 7</div>
+        <div class="movie-info">
+          <div class="movie-title">A Casa Vazia</div>
+          <div class="movie-meta">2023 • Terror</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

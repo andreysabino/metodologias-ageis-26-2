@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CineFlow - Detalhes do Filme</title>
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+  .detail-poster {
+    background: linear-gradient(135deg, #0f172a 0%, #1e40af 50%, #06b6d4 100%);
+  }
+  .detail-poster::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), transparent 60%);
+  }
+  .detail-poster-title {
+    position: relative;
+    z-index: 2;
+    font-weight: 800;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="logo">
+    <span class="logo-mark">C</span>
+    <span>Cine<span class="logo-accent">Flow</span></span>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">⌕</span>
+    <input type="text" placeholder="Buscar filmes, séries...">
+  </div>
+  <div class="topbar-actions">
+    <button class="icon-btn" title="Favoritos">♥</button>
+    <button class="icon-btn" title="Notificações">🔔</button>
+    <div class="user-avatar">A</div>
+  </div>
+</header>
+
+<section class="detail-hero">
+  <div class="detail-layout">
+    <div class="detail-poster">
+      <div class="detail-poster-title">Horizonte Infinito</div>
+    </div>
+
+    <div class="detail-info">
+      <span class="hero-tag">Filme</span>
+      <h1>Horizonte Infinito</h1>
+      <div class="detail-meta">
+        <span>2024</span>
+        <span>•</span>
+        <span>2h 22min</span>
+        <span>•</span>
+        <span>14 anos</span>
+        <span>•</span>
+        <span class="detail-tag">Ficção Científica</span>
+        <span class="detail-tag">Drama</span>
+      </div>
+      <p class="detail-synopsis">
+        Após uma anomalia estelar interromper a comunicação com a Terra, uma pequena
+        tripulação a bordo da nave Horizon precisa decidir o destino de uma civilização
+        inteira enquanto confronta memórias que insistem em não permanecer no passado.
+        Uma reflexão sobre tempo, perda e o preço do silêncio.
+      </p>
+      <p class="detail-cast">
+        <strong>Direção:</strong> Amanda Reyes &nbsp;•&nbsp;
+        <strong>Elenco:</strong> Luís Veiga, Priya Shah, Takeshi Mori, Elena Costa
+      </p>
+
+      <div class="rating-widget">
+        <div class="rating-widget-title">Nota média da comunidade</div>
+        <div class="rating-average">
+          <span class="big-note">9.2</span>
+          <span class="scale">/ 10 &nbsp;·&nbsp; 2.847 avaliações</span>
+        </div>
+        <div class="user-rating-label">Sua avaliação</div>
+        <div class="rating-slider">
+          <div class="rating-dot">1</div>
+          <div class="rating-dot">2</div>
+          <div class="rating-dot">3</div>
+          <div class="rating-dot">4</div>
+          <div class="rating-dot">5</div>
+          <div class="rating-dot">6</div>
+          <div class="rating-dot">7</div>
+          <div class="rating-dot">8</div>
+          <div class="rating-dot selected">9</div>
+          <div class="rating-dot">10</div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="action-btn primary">▶ Assistir trailer</button>
+        <button class="action-btn favorited">♥ Favoritado</button>
+        <button class="action-btn">↗ Compartilhar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="placeholder-section">
+  <strong>Comentários</strong>
+  Espaço reservado para a seção de comentários do filme. Essa funcionalidade será
+  desenvolvida na Sprint 2, incluindo opções de comentário público ou privado.
+</div>
+</body>
+</html>

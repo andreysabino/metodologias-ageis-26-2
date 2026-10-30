@@ -1,0 +1,321 @@
+/* Estilos específicos da Sprint 2 — reaproveita o shared/style.css */
+
+/* Abas Filmes | Séries */
+.tabs-filmes-series {
+  display: flex;
+  gap: 32px;
+  padding: 0 48px;
+  margin-top: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.tab {
+  padding: 12px 4px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.tab.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+/* Chips de gênero */
+.chips-row {
+  display: flex;
+  gap: 10px;
+  padding: 16px 48px;
+  overflow-x: auto;
+  flex-wrap: wrap;
+}
+.chip {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.chip.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+/* Comentários */
+.comments-section {
+  padding: 32px 48px;
+}
+.comments-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.comment-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+.visibility-toggle {
+  display: inline-flex;
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 4px;
+  margin-bottom: 12px;
+  gap: 4px;
+}
+.visibility-toggle button {
+  padding: 8px 14px;
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+.visibility-toggle button.active {
+  background: var(--accent);
+  color: white;
+}
+.comment-form textarea {
+  width: 100%;
+  min-height: 90px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  padding: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+.comment-form .submit-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+.comment {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.comment.private {
+  background: rgba(74, 127, 255, 0.06);
+  border-color: rgba(74, 127, 255, 0.2);
+}
+.comment-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), #7c3aed);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.comment-body {
+  flex: 1;
+}
+.comment-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.comment-author {
+  font-weight: 600;
+}
+.comment-date {
+  color: var(--text-dim);
+  font-size: 12px;
+}
+.comment-text {
+  color: #d1d5e0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.private-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--accent);
+  background: rgba(74, 127, 255, 0.15);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.comment-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Ranking */
+.ranking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px 48px;
+}
+.ranking-item {
+  display: grid;
+  grid-template-columns: 60px 80px 1fr auto;
+  gap: 20px;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 24px;
+}
+.rank-position {
+  font-size: 28px;
+  font-weight: 800;
+  text-align: center;
+  color: var(--text-muted);
+}
+.rank-position.top {
+  color: var(--star);
+}
+.rank-poster {
+  width: 60px;
+  aspect-ratio: 2/3;
+  border-radius: 6px;
+}
+.rank-info h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+.rank-info p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.rank-score {
+  text-align: right;
+}
+.rank-score .big-note {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--star);
+}
+.rank-score .nvotes {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* Temporadas / episódios */
+.temporadas-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 24px 48px 16px;
+}
+.temporada-tab {
+  padding: 10px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.temporada-tab.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+.episodios-list {
+  padding: 0 48px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.episodio {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  gap: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  align-items: center;
+}
+.episodio-thumb {
+  width: 180px;
+  aspect-ratio: 16/9;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #4c1d95, #be185d);
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 8px;
+  color: white;
+  font-weight: 700;
+  font-size: 12px;
+}
+.episodio-info h4 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+.episodio-info .meta {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+.episodio-info p {
+  font-size: 13px;
+  color: #d1d5e0;
+}
+.episodio-play {
+  padding: 10px 16px;
+  background: white;
+  color: #0a0e1a;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Nota média com distribuição */
+.rating-distribution {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.rating-distribution .dist-title {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.dist-bar-row {
+  display: grid;
+  grid-template-columns: 24px 1fr 32px;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.dist-bar-bg {
+  height: 6px;
+  background: var(--bg-elevated);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.dist-bar-fill {
+  height: 100%;
+  background: var(--star);
+}

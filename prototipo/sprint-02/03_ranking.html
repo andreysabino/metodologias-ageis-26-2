@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CineFlow - Ranking</title>
+<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="style-sprint2.css">
+<style>
+  .rank-poster.p1 { background: linear-gradient(135deg, #0f172a, #06b6d4); }
+  .rank-poster.p2 { background: linear-gradient(135deg, #1e1b4b, #ec4899); }
+  .rank-poster.p3 { background: linear-gradient(135deg, #7f1d1d, #fde047); }
+  .rank-poster.p4 { background: linear-gradient(135deg, #164e63, #22d3ee); }
+  .rank-poster.p5 { background: linear-gradient(135deg, #450a0a, #f59e0b); }
+  .rank-poster.p6 { background: linear-gradient(135deg, #701a75, #f472b6); }
+  .rank-poster.p7 { background: linear-gradient(135deg, #052e16, #65a30d); }
+  .rank-poster.p8 { background: linear-gradient(135deg, #713f12, #fef3c7); }
+  .rank-poster.p9 { background: linear-gradient(135deg, #4c1d95, #f59e0b); }
+  .rank-poster.p10 { background: linear-gradient(135deg, #0f172a, #cbd5e1); }
+
+  .page-header { padding: 32px 48px 16px; }
+  .page-header h1 { font-size: 36px; margin-bottom: 4px; }
+  .page-header p { color: var(--text-muted); margin-bottom: 24px; }
+  .ranking-controls { display: flex; align-items: center; gap: 24px; justify-content: space-between; }
+  .ranking-tabs { display: flex; gap: 24px; }
+  .ranking-tab { font-size: 15px; font-weight: 600; color: var(--text-muted); cursor: pointer; padding-bottom: 4px; }
+  .ranking-tab.active { color: var(--text); border-bottom: 2px solid var(--accent); }
+  .ranking-tab.disabled { opacity: 0.5; }
+  .ranking-tab small { display: block; font-size: 11px; font-weight: normal; }
+  .period-dropdown { padding: 10px 16px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; color: var(--text-muted); font-size: 13px; opacity: 0.7; cursor: not-allowed; }
+
+  .rank-bar-bg { height: 4px; background: var(--bg-elevated); border-radius: 2px; margin-top: 8px; overflow: hidden; }
+  .rank-bar-fill { height: 100%; background: var(--accent); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="logo"><span class="logo-mark">C</span><span>Cine<span class="logo-accent">Flow</span></span></div>
+  <div class="search-box"><span class="search-icon">⌕</span><input type="text" placeholder="Buscar filmes, séries..."></div>
+  <div class="topbar-actions"><button class="icon-btn">♥</button><button class="icon-btn">🔔</button><div class="user-avatar">A</div></div>
+</header>
+
+<div class="page-header">
+  <h1>Ranking</h1>
+  <p>Os filmes mais bem avaliados pela comunidade</p>
+  <div class="ranking-controls">
+    <div class="ranking-tabs">
+      <div class="ranking-tab active">Por Nota</div>
+      <div class="ranking-tab disabled">Por Curtidas <small>em breve na Sprint 3</small></div>
+    </div>
+    <div class="period-dropdown">Todos os períodos ▾</div>
+  </div>
+</div>
+
+<div class="ranking-list">
+  <div class="ranking-item">
+    <div class="rank-position top">1º</div>
+    <div class="rank-poster p1"></div>
+    <div class="rank-info"><h3>Horizonte Infinito</h3><p>2024 • Ficção Científica</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:92%"></div></div></div>
+    <div class="rank-score"><div class="big-note">9.2</div><div class="nvotes">2.847 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position top">2º</div>
+    <div class="rank-poster p5"></div>
+    <div class="rank-info"><h3>Caçadores de Memórias</h3><p>2024 • Ação</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:90%"></div></div></div>
+    <div class="rank-score"><div class="big-note">9.0</div><div class="nvotes">1.923 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position top">3º</div>
+    <div class="rank-poster p2"></div>
+    <div class="rank-info"><h3>Guerreiros do Alvorecer</h3><p>2024 • Ação</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:89%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.9</div><div class="nvotes">2.134 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">4º</div>
+    <div class="rank-poster p4"></div>
+    <div class="rank-info"><h3>Projeto Omega</h3><p>2024 • Ficção Científica</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:88%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.8</div><div class="nvotes">1.645 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">5º</div>
+    <div class="rank-poster p3"></div>
+    <div class="rank-info"><h3>Noite em Veneza</h3><p>2023 • Suspense</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:87%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.7</div><div class="nvotes">1.512 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">6º</div>
+    <div class="rank-poster p6"></div>
+    <div class="rank-info"><h3>A Dança das Sombras</h3><p>2023 • Suspense</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:85%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.5</div><div class="nvotes">1.287 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">7º</div>
+    <div class="rank-poster p7"></div>
+    <div class="rank-info"><h3>O Último Verão</h3><p>2024 • Drama</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:84%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.4</div><div class="nvotes">1.102 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">8º</div>
+    <div class="rank-poster p8"></div>
+    <div class="rank-info"><h3>Luzes de Tóquio</h3><p>2023 • Drama</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:83%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.3</div><div class="nvotes">945 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">9º</div>
+    <div class="rank-poster p9"></div>
+    <div class="rank-info"><h3>Cartas para o Mar</h3><p>2024 • Romance</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:81%"></div></div></div>
+    <div class="rank-score"><div class="big-note">8.1</div><div class="nvotes">812 avaliações</div></div>
+  </div>
+  <div class="ranking-item">
+    <div class="rank-position">10º</div>
+    <div class="rank-poster p10"></div>
+    <div class="rank-info"><h3>Fronteira Cinza</h3><p>2024 • Drama</p><div class="rank-bar-bg"><div class="rank-bar-fill" style="width:78%"></div></div></div>
+    <div class="rank-score"><div class="big-note">7.8</div><div class="nvotes">678 avaliações</div></div>
+  </div>
+</div>
+</body>
+</html>

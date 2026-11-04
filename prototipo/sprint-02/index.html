@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CineFlow - Protótipo Sprint 2</title>
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+  .nav-wrapper { max-width: 900px; margin: 0 auto; padding: 64px 24px; }
+  .nav-wrapper h1 { font-size: 36px; margin-bottom: 8px; }
+  .nav-wrapper .lead { color: var(--text-muted); margin-bottom: 40px; }
+  .section-group-title { font-size: 14px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin: 32px 0 12px; }
+  .screen-list { display: grid; gap: 12px; }
+  .screen-link { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; display: flex; align-items: center; gap: 20px; text-decoration: none; color: var(--text); }
+  .screen-link:hover { border-color: var(--accent); }
+  .screen-num { width: 48px; height: 48px; background: rgba(74,127,255,0.15); color: var(--accent); border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; flex-shrink: 0; }
+  .screen-info { flex: 1; }
+  .screen-info h3 { font-size: 16px; margin-bottom: 4px; }
+  .screen-info p { color: var(--text-muted); font-size: 14px; margin: 0; }
+  .us-tag { font-size: 11px; color: var(--accent); background: rgba(74,127,255,0.1); padding: 2px 8px; border-radius: 999px; }
+  .arrow { color: var(--text-dim); }
+</style>
+</head>
+<body>
+<div class="nav-wrapper">
+  <div class="logo" style="margin-bottom: 32px;">
+    <span class="logo-mark">C</span>
+    <span>Cine<span class="logo-accent">Flow</span></span>
+  </div>
+  <h1>Protótipo da Sprint 2</h1>
+  <p class="lead">Cinco telas da Sprint 2: duas totalmente novas (ranking e série) e três evoluções da Sprint 1.</p>
+
+  <div class="section-group-title">Telas novas</div>
+  <div class="screen-list">
+    <a href="03_ranking.html" class="screen-link">
+      <div class="screen-num">03</div>
+      <div class="screen-info">
+        <h3>Ranking de Filmes <span class="us-tag">US13</span></h3>
+        <p>Lista dos 10 filmes mais bem avaliados pela comunidade</p>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+    <a href="04_serie_temporadas.html" class="screen-link">
+      <div class="screen-num">04</div>
+      <div class="screen-info">
+        <h3>Detalhes de Série <span class="us-tag">US20</span></h3>
+        <p>Primeira tela de série, com seletor de temporadas e lista de episódios</p>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+
+  <div class="section-group-title">Evoluções de telas da Sprint 1</div>
+  <div class="screen-list">
+    <a href="01_catalogo_filtros.html" class="screen-link">
+      <div class="screen-num">01</div>
+      <div class="screen-info">
+        <h3>Catálogo com filtros <span class="us-tag">US17 US18</span></h3>
+        <p>Abas Filmes/Séries e chips de gênero no catálogo</p>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+    <a href="02_detalhes_comentarios.html" class="screen-link">
+      <div class="screen-num">02</div>
+      <div class="screen-info">
+        <h3>Detalhes do filme com Comentários <span class="us-tag">US09 US10 US11</span></h3>
+        <p>Seção de comentários com toggle público/privado</p>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+    <a href="05_nota_media.html" class="screen-link">
+      <div class="screen-num">05</div>
+      <div class="screen-info">
+        <h3>Nota média expandida <span class="us-tag">US08</span></h3>
+        <p>Widget com nota média, barra de progresso e distribuição das notas</p>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+</div>
+</body>
+</html>
